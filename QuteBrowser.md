@@ -7,15 +7,15 @@
 ```
 $ pacman -S qutebrowser
 ```
-**Using install.sh**
+**Using dot.sh**
 ```
-$ ./install.sh install qutebrowser
+$ ./dot.sh i qutebrowser
 ```
 
 ## Configuration
 **If you used pacman:**
 ```
-$ ./install.sh config qutebrowser
+$ ./dot.sh c qutebrowser
 ```
-**If you used install.sh:**
+**If you used dot.sh:**
 > No need for extra config, it will install config files within the last command.
