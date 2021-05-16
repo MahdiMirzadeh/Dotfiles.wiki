@@ -13,3 +13,5 @@
  [Fonts Configuration](fonts)
 
  [Display Manager](lightdm)
+
+ [Window Manager](i3)
