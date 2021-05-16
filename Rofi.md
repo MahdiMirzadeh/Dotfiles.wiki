@@ -7,7 +7,7 @@
 ```
 $ pacman -S rofi
 ```
-**Using install.sh:**
+**Using dot.sh:**
 ```
-$ ./install.sh install rofi
+$ ./dot.sh i rofi
 ```
