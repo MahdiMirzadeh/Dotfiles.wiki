@@ -9,15 +9,17 @@ $ pacman -S picom
 ```
 **Using dot.sh:**
 ```
-$ ./dot.sh install picom
+$ ./dot.sh i picom
 ```
-## Confuration
+
+## Configuration
 **If you used pacman:**
 ```
-$ ./dot.sh config picom
+$ ./dot.sh c picom
 ```
 **If you used dot.sh:**
 > No need for extra config, it will install config files within the last command.
+
 ## Start Service
 If it didn't Start - Without Reboot:
 ```
