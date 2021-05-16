@@ -1,5 +1,3 @@
-# Requirements
-
 * **Ram Usage:** `~200MB`
 * **Distro:** `Arch Linux`
 
