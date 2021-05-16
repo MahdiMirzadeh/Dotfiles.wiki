@@ -7,5 +7,5 @@ $ pacman -S xorg
 ```
 **Using install.sh**
 ```
-$ ./install.sh install xorg
+$ ./install.sh i xorg
 ```
