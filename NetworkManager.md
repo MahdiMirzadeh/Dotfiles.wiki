@@ -10,7 +10,7 @@ network-manager-applet
 ```
 **Using dot.sh:**
 ```
-$ ./dot.sh install network
+$ ./dot.sh i network
 ```
 
 ## Enable Service
