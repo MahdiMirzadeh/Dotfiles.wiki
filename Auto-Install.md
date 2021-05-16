@@ -9,7 +9,7 @@ $ curl -Ls https://git.io/J3UPC | bash
 $ curl -Ls https://git.io/J3UPC | sudo bash
 ```
 
-### Method 2: Using install.sh
+### Method 2: Using dot.sh
 
 ```
 $ git clone https://github.com/mahdymirzade/dotfiles.git
