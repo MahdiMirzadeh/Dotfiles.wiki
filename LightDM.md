@@ -1,4 +1,4 @@
-<a href="https://raw.githubusercontent.com/mahdymirzade/mahdymirzade/main/assets/dotfiles/lightdm.gif"><img src="https://raw.githubusercontent.com/mahdymirzade/mahdymirzade/main/assets/dotfiles/lightdm.gif" alt="LightDM Gif"></a>
+<img src="https://raw.githubusercontent.com/mahdymirzade/mahdymirzade/main/assets/dotfiles/lightdm.gif" alt="LightDM Gif">
 
 [LightDM](https://github.com/canonical/lightdm) is a cross-desktop display manager.
 
