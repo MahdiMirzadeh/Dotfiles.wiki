@@ -1,9 +1,9 @@
 # Installation
 
- ### [System Requirements](Requirements)	 
+ [System Requirements](Requirements)	 
 
- ### [Automatic Installation](Auto-Install)
+ [Automatic Installation](Auto-Install)
 
- ### [Manual Installation](Manual-Install)
+ [Manual Installation](Manual-Install)
 
 # Details
