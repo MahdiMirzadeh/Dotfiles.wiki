@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/mahdymirzade/mahdymirzade/main/assets/dotfiles/lq/rofi.gif" alt="Rofi Gif">
+<img src="https://raw.githubusercontent.com/mahdymirzade/mahdymirzade/main/assets/dotfiles/rofi.gif" alt="Rofi Gif">
 
 [Rofi](https://github.com/DaveDavenport/rofi) is a window switcher, application launcher and dmenu replacement.
 
