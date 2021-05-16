@@ -1,5 +1,3 @@
-## Auto Install
-
 You can use one of these ways to install packages and configuration.
 
 ### Method 1: One-line install command:
