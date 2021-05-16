@@ -1,4 +1,7 @@
-Install following packages if you are missing characters/fonts/monospace:
+Run only one of these to install following packages for fonts installation:
+```
+$ ./install.sh install fonts
+```
 ```
 $ pacman -S noto-fonts noto-fonts-cjk \
 noto-fonts-emoji noto-fonts-extra pango \
