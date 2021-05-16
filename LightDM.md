@@ -11,12 +11,12 @@ $ pacman -S lightdm lightdm-gtk-greeter
 ```
 **Using dot.sh**
 ```
-$ ./dot.sh install lightdm
+$ ./dot.sh i lightdm
 ```
 ## Configuration
 **If you used pacman:**
 ```
-$ ./dot.sh config lightdm
+$ ./dot.sh c lightdm
 ```
 **If you used dot.sh:**
 > No need for extra config, it will install config files within the last command.
