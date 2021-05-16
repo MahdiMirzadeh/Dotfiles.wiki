@@ -5,15 +5,15 @@
 ```
 $ pacman -S mpv
 ```
-**Using install.sh:**
+**Using dot.sh:**
 ```
-$ ./install.sh install mpv
+$ ./dot.sh i mpv
 ```
 
 ## Configuration
 **If you used pacman:**
 ```
-$ ./config/mpv/install
+$ ./dot.sh c mpv
 ```
-**If you used install.sh:**
+**If you used dot.sh:**
 > No need for extra config, it will install config files within the last command.
