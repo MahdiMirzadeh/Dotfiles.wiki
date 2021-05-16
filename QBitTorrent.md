@@ -16,7 +16,7 @@ $ ./dot.sh i qbittorrent
 ```
 
 ## Theme Usage
-1. [Click Here to Download .qbtheme File](https://github.com/mahdymirzade/dotfiles/raw/main/config/qbittorrent/qbittorrent.qbtheme)
+1. [Click Here to Download .qbtheme File](https://github.com/mahdymirzade/dotfiles/raw/main/.config/qbittorrent/qbittorrent.qbtheme)
 2. Enable theme selection from menu: → Tools → Options → Behavior → Interface → Use custom UI Theme
 3. In 'UI Theme file' click on the file icon and select your '.qbtheme' file
 4. Restart qbittorrent to apply theme
