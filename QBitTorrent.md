@@ -7,9 +7,9 @@
 ```
 $ pacman -S qbittorrent
 ```
-**Using install.sh:**
+**Using dot.sh:**
 ```
-$ ./install.sh install qbittorrent
+$ ./dot.sh i qbittorrent
 ```
 
 ## Theme Usage
