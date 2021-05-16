@@ -7,14 +7,14 @@
 ```
 $ pacman -S kitty
 ```
-**Using install.sh**
+**Using dot.sh**
 ```
-$ ./install.sh install kitty
+$ ./dot.sh i kitty
 ```
 ## Configuration
 **If you used pacman:**
 ```
-$ ./install.sh config kitty
+$ ./dot.sh c kitty
 ```
-**If you used install.sh:**
+**If you used dot.sh:**
 > No need for extra config, it will install config files within the last command.
