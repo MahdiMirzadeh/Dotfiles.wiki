@@ -27,7 +27,7 @@ Clone this repo and start setting up configurations:
 ```
 $ git clone https://github.com/mahdymirzade/dotfiles.git
 $ cd dotfiles
-$ ./install.sh config full
+$ ./install.sh c full
 ```
 
 ## Step 4: Enable services using systemd
