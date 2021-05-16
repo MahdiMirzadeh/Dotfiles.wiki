@@ -5,7 +5,7 @@
 
  [Manual Installation](Manual-Install)
 
-# Details
+# [Details](details)
  [Graphical Server](xorg)
 
  [Fonts Configuration](fonts)
