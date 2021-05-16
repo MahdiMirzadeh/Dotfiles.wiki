@@ -1,4 +1,3 @@
-# Manual Install
 These are the instructions for manual installation.
 
 ## Step 1: Update databases
