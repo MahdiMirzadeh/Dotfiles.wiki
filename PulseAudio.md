@@ -11,7 +11,7 @@ $ pacman -S pulseaudio pavucontrol
 ```
 **Using dot.sh:**
 ```
-$ ./dot.sh install audio
+$ ./dot.sh i audio
 ```
 
 ## Start Serivce
