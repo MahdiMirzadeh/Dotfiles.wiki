@@ -9,5 +9,5 @@ ttf-dejavu ttf-liberation ttf-hack
 ```
 **Using dot.sh:**
 ```
-$ ./dot.sh install fonts
+$ ./dot.sh i fonts
 ```
