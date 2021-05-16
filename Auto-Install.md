@@ -14,5 +14,5 @@ $ curl -Ls https://git.io/J3UPC | sudo bash
 ```
 $ git clone https://github.com/mahdymirzade/dotfiles.git
 $ cd dotfiles
-$ ./install.sh full
+$ ./install.sh f
 ```
