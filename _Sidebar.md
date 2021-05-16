@@ -1,12 +1,12 @@
 # [Home](./)
-# [Installation](Install)
+## [Installation](Install)
  [System Requirements](Requirements)
 
  [Automatic Installation](Auto-Install)
 
  [Manual Installation](Manual-Install)
 
-# [Details](details)
+## [Details](details)
  [Graphical Server](xorg)
 
  [Fonts Configuration](fonts)
