@@ -8,9 +8,9 @@
 $ pacman -S networkmanager \
 network-manager-applet
 ```
-**Using install.sh:**
+**Using dot.sh:**
 ```
-$ ./install.sh install network
+$ ./dot.sh install network
 ```
 
 ## Enable Service
