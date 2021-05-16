@@ -4,7 +4,7 @@
 | Fonts Configuration   | [Fonts](fonts)                               | File Manager          | [Thunar](thunar)                      	    |
 | Display Manager       | [LightDM](lightdm)           	        | Internet Browser      | [QuteBrowser](qutebrowser)  	            |
 | Window Manager        | [i3](i3)                     	        | Program Launcher      | [Rofi](rofi)                                     |
-| Audio Server	      	| [PulseAudio](pulseaudio)		        | GTK Themes            | [Dracula Theme](themes)                          |
+| Audio Server	      	| [PulseAudio](pulseaudio)		        | GTK Themes            | [Dracula Theme](gtk)                          |
 | Network Manager     	| [networkmanager](networkmanager)	        | BitTorrent Client     | [QBittorrent](qbittorrent)                       |
 | Compositor            | [Picom](picom)                               | CLI Text Editor       | [Vim](vim)                                       |
 | Shell                 | [ZSH](zsh)                                   | GUI Text Editor       | Soon                                              |
