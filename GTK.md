@@ -8,15 +8,15 @@ GTK is probably installed, if not install it:
 ```
 $ pacman -S gtk2 gtk3 gtk4
 ```
-**Using install.sh:**
+**Using dot.sh:**
 ```
-$ ./install.sh install themes
+$ ./dot.sh i themes
 ```
 
 ## Configuration
 **If you used pacman:**
 ```
-$ ./install.sh config themes
+$ ./dot.sh c themes
 ```
-**If you used install.sh:**
+**If you used dot.sh:**
 > No need for extra config, it will install config files within the last command.
