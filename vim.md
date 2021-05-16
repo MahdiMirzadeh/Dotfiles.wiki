@@ -5,15 +5,15 @@
 ```
 $ pacman -S vim
 ```
-**Using install.sh:**
+**Using dot.sh:**
 ```
-$ ./install.sh install vim
+$ ./dot.sh i vim
 ```
 
 ## Configuration
 **If you used pacman:**
 ```
-$ ./install.sh config vim
+$ ./dot.sh c vim
 ```
-**If you used install.sh:**
+**If you used dot.sh:**
 > No need for extra config, it will install config files within the last command.
