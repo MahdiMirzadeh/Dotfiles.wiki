@@ -7,15 +7,15 @@
 ```
 $ pacman -S zsh
 ```
-**Using install.sh:**
+**Using dot.sh:**
 ```
-$ ./install.sh install zsh
+$ ./dot.sh i zsh
 ```
 
 ## Configuration
 **If you used pacman:**
 ```
-$ ./install.sh config zsh
+$ ./dot.sh c zsh
 ```
-**If you used pacman:**
+**If you used dot.sh:**
 > No need for extra config, it will install config files within the last command.
