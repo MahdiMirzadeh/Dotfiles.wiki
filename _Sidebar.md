@@ -8,7 +8,9 @@
 
 # Details
 
- [Graphical Server](xorg)	 
+ [Graphical Server](xorg)
+
+ [Audio Server](pulseaudio)
 
  [Fonts Configuration](fonts)
 
