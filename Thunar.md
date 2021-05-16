@@ -10,7 +10,7 @@ thunar-archive-plugin \
 thunar-media-tags-plugin \
 thunar-volman xarchiver
 ```
-**Using install.sh:**
+**Using dot.sh:**
 ```
-$ ./install.sh install thunar
+$ ./dot.sh i thunar
 ```
