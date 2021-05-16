@@ -5,13 +5,13 @@
 [pavucontrol](https://freedesktop.org/software/pulseaudio/pavucontrol/) is the PulseAudio Volume Control.
 
 ## Installation
-**Using pacman**
+**Using pacman:**
 ```
 $ pacman -S pulseaudio pavucontrol
 ```
-**Using install.sh**
+**Using dot.sh:**
 ```
-$ ./install.sh install audio
+$ ./dot.sh install audio
 ```
 
 ## Start Serivce
