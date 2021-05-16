@@ -2,7 +2,7 @@
 | --------------------- | --------------------------------------------- | --------------------- | ------------------------------------------------- |
 | Graphical Server      | [Xorg](xorg)                 	        | Terminal Emulater     | [Kitty](kitty)               	            |
 | Fonts Configuration   | [Fonts](fonts)                               | File Manager          | [Thunar](thunar)                      	    |
-| Display Manager       | [LightDM](lightdm)           	        | Internet Browser      | [QuteBrowser]qute-browser)  	            |
+| Display Manager       | [LightDM](lightdm)           	        | Internet Browser      | [QuteBrowser](qutebrowser)  	            |
 | Window Manager        | [i3](i3)                     	        | Program Launcher      | [Rofi](rofi)                                     |
 | Audio Server	      	| [PulseAudio](pulseaudio)		        | GTK Themes            | [Dracula Theme](themes)                          |
 | Network Manager     	| [networkmanager](networkmanager)	        | BitTorrent Client     | [QBittorrent](qbittorrent)                       |
