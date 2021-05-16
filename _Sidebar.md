@@ -1,4 +1,5 @@
-# Installation
+# [Home](./)
+# [Installation](Install)
  [System Requirements](Requirements)
 
  [Automatic Installation](Auto-Install)
