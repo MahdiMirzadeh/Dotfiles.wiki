@@ -7,3 +7,9 @@
  [Manual Installation](Manual-Install)
 
 # Details
+
+ [Graphical Server](xorg)	 
+
+ [Fonts Configuration](fonts)
+
+ [Display Manager](lightdm)
