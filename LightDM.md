@@ -9,14 +9,14 @@ I use *lightdm-gtk-greeter* as my greeter.
 ```
 $ pacman -S lightdm lightdm-gtk-greeter
 ```
-**Using install.sh**
+**Using dot.sh**
 ```
-$ ./install.sh install lightdm
+$ ./dot.sh install lightdm
 ```
 ## Configuration
 **If you used pacman:**
 ```
-$ ./install.sh config lightdm
+$ ./dot.sh config lightdm
 ```
-**If you used install.sh:**
+**If you used dot.sh:**
 > No need for extra config, it will install config files within the last command.
