@@ -12,7 +12,8 @@
 
  [Display Manager](lightdm)
 
- [Window Manager](i3)<br/>
+ [Window Manager](i3)
+
  [Audio Server](pulseaudio)
 
  [Network Manager](networkmanager)
