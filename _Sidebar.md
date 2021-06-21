@@ -2,8 +2,6 @@
 ## [Installation](Install)
  ### [System Requirements](Requirements)
  ### [Automatic Installation](Auto-Install)
-  - [One-line Install Command](Auto-Install#method-1-one-line-install-command)
-  - [Using install.sh](Auto-Install#method-2-using-installsh)
  ### [Manual Installation](Manual-Install)
   - [Step 1: Update databases](Manual-Install#step-1-update-databases)
   - [Step 2: Install requirements](Manual-Install#step-2-install-requirements)
