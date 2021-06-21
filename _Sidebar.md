@@ -1,6 +1,5 @@
 # [Home](./)
 ## [Installation](Install)
- ### [System Requirements](Requirements)
  ### [Automatic Installation](Auto-Install)
  ### [Manual Installation](Manual-Install)
   - [Step 1: Update databases](Manual-Install#step-1-update-databases)
